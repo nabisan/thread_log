@@ -1,0 +1,27 @@
+[package]
+name = "thread_log"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/nabisan/thread_log"
+
+[dependencies]
+log_syntax = { git = "https://github.com/nabisan/log_syntax", tag = "v0.1.0" }
+time_ns = { git = "https://github.com/nabisan/time_ns", tag = "v0.2.0" }
+
+[lints.rust]
+unsafe_code = "deny"
+missing_debug_implementations = "warn"
+unreachable_pub = "warn"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+must_use_candidate = "allow"
+missing_panics_doc = "allow"
+missing_errors_doc = "allow"
+large_enum_variant = "allow"
+
+[[bench]]
+name = "log"
+harness = false

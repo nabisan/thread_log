@@ -1,0 +1,12 @@
+thread_log: a log_syntax::Log that writes on its own thread. A full queue drops and counts.
+
+Architectures: x86_64, arm64.
+
+  let log = Log::new(WallClock, Level::Info, NonZero::new(65536).unwrap(),
+                     vec![Box::new(Text::stdout())], |e| eprintln!("thread_log: {e}"))?;
+  info!(log, "connected", venue = "IEX");
+
+  make check
+  make bench
+
+MIT, see LICENSE.
