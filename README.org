@@ -1,8 +1,12 @@
+#+OPTIONS: ^:nil
+
 thread_log: a log_syntax::Log that writes on its own thread. A full queue drops and counts.
 
 Architectures: x86_64, arm64.
 
-  make check
-  make bench
+#+begin_src sh
+make check
+make bench
+#+end_src
 
 MIT, see LICENSE.
