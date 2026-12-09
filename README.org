@@ -1,6 +1,8 @@
 #+OPTIONS: ^:nil
 
-thread_log: a log_syntax::Log that writes on its own thread. A full queue drops and counts.
+thread_log: log_syntax::Log that writes on its own thread.
+
+Bounded queue; a full queue drops and counts.
 
 Architectures: x86_64, arm64.
 
